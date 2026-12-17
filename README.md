@@ -1,6 +1,9 @@
 # Surface Graphs
 
+The goal of this small project was to learn how to draw surfaces using code. This developed my understanding of multivariable implicit functions.
+Here is the current progress:
 
+![Surface Graphs preview](media/drawn_graph_rotating.gif)
 
 
 
